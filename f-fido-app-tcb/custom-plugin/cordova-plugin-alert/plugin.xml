@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<plugin id="cordova-plugin-alert" version="0.0.1" xmlns="http://apache.org/cordova/ns/plugins/1.0" xmlns:android="http://schemas.android.com/apk/res/android">
+  <name>AlertPlugin</name>
+  <engines>
+    <engine name="cordova" version=">=3.5.0" />
+  </engines>
+  <js-module name="AlertPlugin" src="www/AlertPlugin.js">
+    <clobbers target="AlertPlugin" />
+  </js-module>
+  
+  <platform name="android">
+    <config-file parent="/*" target="res/xml/config.xml">
+      <feature name="AlertPlugin">
+        <param name="android-package" value="cordova.plugin.alert.AlertPlugin" />
+      </feature>
+    </config-file>
+    <config-file parent="/*" target="AndroidManifest.xml" />
+    <source-file src="src/android/AlertPlugin.java" target-dir="src/cordova/plugin/alert/AlertPlugin" />
+  </platform>
+
+  <platform name="ios">
+    <config-file parent="/*" target="config.xml">
+      <feature name="AlertPlugin">
+        <param name="ios-package" value="AlertPlugin" />
+      </feature>
+    </config-file>
+    <header-file src="src/ios/AlertPlugin.h" />
+    <source-file src="src/ios/AlertPlugin.m" />
+  </platform>
+</plugin>

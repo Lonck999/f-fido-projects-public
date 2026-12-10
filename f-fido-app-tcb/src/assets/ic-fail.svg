@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="85" height="85" viewBox="0 0 85 85">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_5251" data-name="Rectangle 5251" width="85" height="85" transform="translate(4650 1447)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Mask_Group_12384" data-name="Mask Group 12384" transform="translate(-4650 -1447)" clip-path="url(#clip-path)">
+    <g id="Group_19810" data-name="Group 19810" transform="translate(4650 1447)">
+      <circle id="Ellipse_2616" data-name="Ellipse 2616" cx="42.5" cy="42.5" r="42.5" fill="#ff5400"/>
+      <path id="Intersection_1" data-name="Intersection 1" d="M0,0H4.711A42.455,42.455,0,0,1,41.946,42.13,42.448,42.448,0,0,1,0,84.572Z" transform="translate(43.054 0.315)" fill="#fff" opacity="0.2"/>
+      <g id="Group_19020" data-name="Group 19020" transform="translate(42.009 13.982) rotate(45)">
+        <path id="Path_8851" data-name="Path 8851" d="M0,0V39.637" transform="translate(19.818 0)" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="8"/>
+        <path id="Path_8852" data-name="Path 8852" d="M0,0V39.637" transform="translate(39.637 19.818) rotate(90)" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="8"/>
+      </g>
+    </g>
+  </g>
+</svg>

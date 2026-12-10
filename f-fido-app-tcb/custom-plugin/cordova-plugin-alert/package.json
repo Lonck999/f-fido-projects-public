@@ -1,0 +1,19 @@
+{
+  "name": "cordova-plugin-alert",
+  "version": "0.0.1",
+  "description": "",
+  "cordova": {
+    "id": "cordova-plugin-alert",
+    "platforms": [
+      "android",
+      "ios"
+    ]
+  },
+  "keywords": [
+    "ecosystem:cordova",
+    "cordova-android",
+    "cordova-ios"
+  ],
+  "author": "Kevin Cheng",
+  "license": "ISC"
+}

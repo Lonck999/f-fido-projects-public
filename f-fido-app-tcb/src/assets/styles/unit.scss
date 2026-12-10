@@ -1,0 +1,492 @@
+// @import "./variables.scss";
+// 引入會壞(疑似是reset的權重被拉高)，變數重新定義一次
+$imgUrl: "@/assets/";
+
+$mainColor1: #008061;
+$mainColor2: #a95f00;
+
+$subColor1: #f6efe5;
+$subColor2: #67aa41;
+$subColor3: #e0eed9;
+$subColor4: #ff5400;
+
+$border_Gray: #dbdbdb;
+$switch_Gray: #afafaf;
+$input_Gray: #f8f8f8;
+
+$common_White: #ffffff;
+$common_LeGray: #f7f7f7;
+$common_LGray: #f5f5f5;
+$common_Gray: #656565;
+$common_Black: #333333;
+$common_DBlack: #2a2a2a;
+
+@function calculation($num, $criterion: 16) {
+  // 計算不同基準的rem
+  @return ($num / $criterion) + rem;
+}
+
+@mixin phone768 {
+  @media (max-width: 768px) {
+    @content;
+  }
+}
+
+@mixin phone360 {
+  @media (max-width: 360px) {
+    @content;
+  }
+}
+
+.unit-margin_top10 {
+  margin-top: calculation(10) !important;
+
+  @include phone768 {
+    margin-top: calculation(10, 14) !important;
+  }
+
+  @include phone360 {
+    margin-top: calculation(10, 12) !important;
+  }
+}
+
+.unit-margin_top14 {
+  margin-top: calculation(14) !important;
+
+  @include phone768 {
+    margin-top: calculation(14, 14) !important;
+  }
+
+  @include phone360 {
+    margin-top: calculation(14, 12) !important;
+  }
+}
+
+.unit-margin_top20 {
+  margin-top: calculation(20) !important;
+
+  @include phone768 {
+    margin-top: calculation(20, 14) !important;
+  }
+
+  @include phone360 {
+    margin-top: calculation(20, 12) !important;
+  }
+}
+
+.unit-margin_top40 {
+  margin-top: calculation(40) !important;
+
+  @include phone768 {
+    margin-top: calculation(40, 14) !important;
+  }
+
+  @include phone360 {
+    margin-top: calculation(40, 12) !important;
+  }
+}
+
+.unit-f14 {
+  font-size: calculation(14) !important;
+
+  @include phone768 {
+    font-size: calculation(14, 14) !important;
+  }
+
+  @include phone360 {
+    font-size: calculation(14, 12) !important;
+  }
+}
+
+.unit-f16 {
+  font-size: calculation(16) !important;
+
+  @include phone768 {
+    font-size: calculation(16, 14) !important;
+  }
+
+  @include phone360 {
+    font-size: calculation(16, 12) !important;
+  }
+}
+
+.unit-gray {
+  color: $common_Gray !important;
+}
+
+.btn-box {
+  button {
+    &.disabled {
+      background: $switch_Gray;
+      pointer-events: none;
+    }
+  }
+}
+
+main:has(.unit-full) {
+  min-height: calc(100vh - calc(4.025rem + env(safe-area-inset-top)));
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+
+  @include phone768 {
+    min-height: calc(100vh - calc(4.6rem + env(safe-area-inset-top)));
+  }
+
+  @include phone360 {
+    min-height: calc(100vh - calc(5.366rem + env(safe-area-inset-top)));
+  }
+
+  .unit-face-box {
+    min-height: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+
+    .top-box {
+      flex-grow: 1;
+    }
+  }
+}
+
+.unit-face-box {
+  .top-box {
+    padding: 0 calculation(20) calculation(20);
+    margin-bottom: calculation(20);
+
+    @include phone768 {
+      padding: 0 calculation(20, 14) calculation(20, 14);
+      margin-bottom: calculation(20, 14);
+    }
+
+    @include phone360 {
+      padding: 0 calculation(20, 12) calculation(20, 12);
+      margin-bottom: calculation(20, 12);
+    }
+
+    .unit-link {
+      display: inline-flex;
+      text-decoration: underline;
+    }
+
+    .unit-infoList {
+      list-style: none;
+
+      &.no-line {
+        li {
+          padding-bottom: 0;
+          border-bottom: none;
+        }
+      }
+
+      &.center-mode {
+        li {
+          justify-content: center;
+
+          p {
+            width: auto;
+          }
+        }
+      }
+
+      li {
+        display: flex;
+        padding-bottom: calculation(10);
+        border-bottom: 1px solid #d0d0d0;
+
+        @include phone768 {
+          padding-bottom: calculation(10, 14);
+        }
+
+        @include phone360 {
+          padding-bottom: calculation(10, 12);
+        }
+
+        p {
+          font-size: calculation(14);
+          width: 50%;
+
+          @include phone768 {
+            font-size: calculation(14, 14);
+          }
+
+          @include phone360 {
+            font-size: calculation(14, 12);
+          }
+
+          &:nth-child(2) {
+            margin-left: calculation(14);
+
+            @include phone768 {
+              margin-left: calculation(14, 14);
+            }
+
+            @include phone360 {
+              margin-left: calculation(14, 12);
+            }
+          }
+        }
+      }
+    }
+
+    .unit-radio-area {
+      display: flex;
+      flex-direction: column;
+
+      .unit-radio-title {
+        display: flex;
+        align-items: flex-start;
+        font-weight: bold;
+        font-size: calculation(14);
+        margin-bottom: calculation(10);
+
+        @include phone768 {
+          font-size: calculation(14, 14);
+          margin-bottom: calculation(10, 14);
+        }
+
+        @include phone360 {
+          font-size: calculation(14, 12);
+          margin-bottom: calculation(10, 12);
+        }
+
+        &.required {
+          &::before {
+            content: "*";
+            font-weight: bold;
+            font-size: calculation(14);
+            margin-right: 0.25rem;
+            color: #e40000;
+
+            @include phone768 {
+              font-size: calculation(14, 14);
+            }
+
+            @include phone360 {
+              font-size: calculation(14, 12);
+            }
+          }
+        }
+      }
+
+      .unit-radio-box {
+        display: flex;
+        gap: 0 calculation(20);
+
+        @include phone768 {
+          gap: 0 calculation(20, 14);
+        }
+
+        @include phone360 {
+          gap: 0 calculation(20, 12);
+        }
+
+        label {
+          display: flex;
+          align-items: center;
+          gap: 0 calculation(8);
+
+          @include phone768 {
+            gap: 0 calculation(8, 14);
+          }
+
+          @include phone360 {
+            gap: 0 calculation(8, 12);
+          }
+
+          input {
+            width: calculation(20);
+            aspect-ratio: 1/1;
+            background: url($imgUrl + "ic-radio.svg") no-repeat center / contain;
+
+            @include phone768 {
+              width: calculation(20, 14);
+            }
+
+            @include phone360 {
+              width: calculation(20, 12);
+            }
+
+            &:checked {
+              background-image: url($imgUrl + "ic-radio-checked.svg");
+            }
+          }
+
+          p {
+            font-size: calculation(14);
+
+            @include phone768 {
+              font-size: calculation(14, 14);
+            }
+
+            @include phone360 {
+              font-size: calculation(14, 12);
+            }
+          }
+        }
+      }
+    }
+
+    .unit-result-box {
+      .img-box {
+        width: calculation(85);
+        margin: 0 auto;
+
+        @include phone768 {
+          width: calculation(85, 14);
+        }
+
+        @include phone360 {
+          width: calculation(85, 12);
+        }
+
+        img {
+          width: 100%;
+        }
+      }
+
+      .unit-result-title {
+        text-align: center;
+        color: #8bce66;
+        font-weight: bold;
+        font-size: calculation(18);
+        margin-top: calculation(10);
+
+        @include phone768 {
+          font-size: calculation(18, 14);
+          margin-top: calculation(10, 14);
+        }
+
+        @include phone360 {
+          font-size: calculation(18, 12);
+          margin-top: calculation(10, 12);
+        }
+      }
+
+      .unit-result-text {
+        text-align: center;
+        padding: 0 calculation(16);
+        font-size: calculation(16);
+        margin-top: calculation(20);
+        font-weight: bold;
+        color: $common_Gray;
+
+        @include phone768 {
+          padding: 0 calculation(16, 14);
+          font-size: calculation(16, 14);
+          margin-top: calculation(20, 14);
+        }
+
+        @include phone360 {
+          padding: 0 calculation(16, 12);
+          font-size: calculation(16, 12);
+          margin-top: calculation(20, 12);
+        }
+
+        b {
+          color: $mainColor2;
+          font-weight: bold;
+        }
+      }
+    }
+  }
+}
+
+.content-block {
+  .unit-slide-box {
+    .unit-slide-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+
+      p {
+        color: $mainColor1;
+        font-weight: bold;
+        font-size: calculation(16);
+
+        @include phone768 {
+          font-size: calculation(16, 14);
+        }
+
+        @include phone360 {
+          font-size: calculation(16, 14);
+        }
+      }
+    }
+
+    .unit-slide-item {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.3s ease-in-out;
+
+      &.focus {
+        grid-template-rows: 1fr;
+      }
+
+      // 純css寫法製作accordion需要多包一層
+      .scroll-wrap {
+        overflow: hidden;
+      }
+
+      .account-box {
+        overflow-y: hidden;
+
+        &:has(.unit-slide-lv2-switch) {
+          padding-bottom: 0.5rem;
+        }
+
+        &.focus{
+          .unit-slide-item {
+            grid-template-rows: 1fr;
+          }
+        }
+
+        .unit-slide-item{
+          margin-top: 6px;
+        }
+
+        .unit-wait {
+          color: $subColor4;
+          border: 1px solid $subColor4;
+          border-radius: 4px;
+          padding: calculation(2) calculation(10);
+          width: auto;
+
+          @include phone768 {
+            padding: calculation(2, 14) calculation(10, 14);
+          }
+
+          @include phone360 {
+            padding: calculation(2, 12) calculation(10, 12);
+          }
+        }
+
+        .unit-slide-lv2-switch {
+          display: flex;
+          justify-content: center;
+          margin-top: calculation(12);
+
+          @include phone768 {
+            margin-top: calculation(12, 14);
+          }
+          @include phone360 {
+            margin-top: calculation(12, 12);
+          }
+
+          img {
+            width: calculation(12);
+
+            @include phone768 {
+              width: calculation(12, 14);
+            }
+            @include phone360 {
+              width: calculation(12, 12);
+            }
+          }
+        }
+      }
+    }
+  }
+}

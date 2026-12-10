@@ -1,0 +1,45 @@
+# Specifies intentionally untracked files to ignore when using Git
+# http://api.example.com/docs/gitignore
+
+*~
+*.sw[mnpcod]
+.tmp
+*.tmp
+*.tmp.*
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+UserInterfaceState.xcuserstate
+$RECYCLE.BIN/
+
+*.log
+log.txt
+npm-debug.log*
+
+/.idea
+/.ionic
+/.sass-cache
+/.sourcemaps
+/.versions
+/.vscode
+/coverage
+/dist
+/node_modules
+/platforms
+/plugins
+/www
+
+android/.idea
+android/local.properties
+android/app/debug/output.json
+android/app/debug/output-metadata.json
+android/app/release/output.json
+android/app/release/output-metadata.json
+
+/custom/node_modules
+# /custom-plugin/cordova-plugin-authsdk
+/custom-plugin/capacitor/android/capacitor/build
+/custom-plugin/capacitor-community/barcode-scanner/android/build
+package-lock.json
+/ios/ipa_output

@@ -1,0 +1,9 @@
+/* 
+  InfoPlist.strings
+  App
+
+  
+*/
+"NSCameraUsageDescription" = "Taiwan Cooperative Bank Fast-ID requests permission to use the camera, which will only be used for scanning QR Code for registration and binding mobile devices, and identity verification purposes.";
+"NSFaceIDUsageDescription" = "Taiwan Cooperative Bank Fast-ID requests users to provide Face ID verification permission, which will only be used for identity verification purposes.";
+"NSPhotoLibraryUsageDescription" = "Taiwan Cooperative Bank Fast-ID requests permission to access Photo Library, which will only be used for reading QR Code images for registration and binding mobile devices, and identity verification purposes.";

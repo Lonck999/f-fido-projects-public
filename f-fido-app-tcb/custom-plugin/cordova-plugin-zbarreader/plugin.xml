@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin xmlns="http://apache.org/cordova/ns/plugins/1.0"
+        id="cordova-plugin-zbarreader" version="1.0.0">
+    <name>Zbar Reader</name>
+    <description>Zbar Reader</description>
+    <license>WebComm</license>
+
+    <js-module src="www/ZbarReader.js" name="ZbarReader">
+        <clobbers target="cordova.plugins.ZbarReader" />
+    </js-module>
+
+    <platform name="android">
+        <config-file parent="/*" target="res/xml/config.xml">
+            <feature name="ZbarReader">
+                <param name="android-package" value="com.plugin.dm.ZbarReader" />
+            </feature>
+        </config-file>
+        <config-file target="AndroidManifest.xml" parent="/manifest">
+            <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+            <!-- 舊版讀檔案權限，by Android API 33 以下的版本 -->
+            <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+            <!-- Android API 33 新增 READ_MEDIA_IMAGES 為讀圖片權限 -->
+            <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+            <!-- Android API 34 新增 READ_MEDIA_VISUAL_USER_SELECTED 為讀部分圖片權限 -->
+            <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED"/>
+        </config-file>
+        <!-- <config-file target="app/build.gradle" parent="dependencies">
+            <dependency org="com.google.mlkit" name="barcode-scanning" version="17.1.0" />
+        </config-file> -->
+        <framework src="com.google.mlkit:barcode-scanning:17.1.0"/>
+        <source-file src="src/android/ZbarReader.java" target-dir="src/com/plugin/dm/"></source-file>
+    </platform>
+</plugin>

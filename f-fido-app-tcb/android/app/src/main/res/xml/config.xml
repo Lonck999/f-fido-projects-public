@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget version="1.0.0" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+  <access origin="*" />
+  
+  <feature name="NativeSettings">
+    <param name="android-package" value="com.phonegap.plugins.nativesettings.NativeSettings"/>
+  </feature>
+
+  <feature name="CordovaHttpPlugin">
+    <param name="android-package" value="com.silkimen.cordovahttp.CordovaHttpPlugin"/>
+  </feature>
+
+  <feature name="AlertPlugin">
+    <param name="android-package" value="cordova.plugin.alert.AlertPlugin"/>
+  </feature>
+
+  <feature name="File">
+    <param name="android-package" value="org.apache.cordova.file.FileUtils"/>
+    <param name="onload" value="true"/>
+  </feature>
+
+  <feature name="IRoot">
+    <param name="android-package" value="de.cyberkatze.iroot.IRoot"/>
+    <param name="onload" value="true"/>
+  </feature>
+
+  <feature name="ScreenShot">
+    <param name="android-package" value="com.xmexe.exe.ScreenShot.ScreenShot"/>
+    <param name="onload" value="true"/>
+  </feature>
+
+  <feature name="Device">
+    <param name="android-package" value="org.apache.cordova.device.Device"/>
+  </feature>
+
+  <feature name="USBDebuggingChecker">
+    <param name="android-package" value="com.plugin.dev.USBDebuggingChecker"/>
+  </feature>
+
+  <feature name="ZbarReader">
+    <param name="android-package" value="com.plugin.dm.ZbarReader"/>
+  </feature>
+
+  <feature name="Diagnostic">
+    <param name="android-package" value="cordova.plugins.Diagnostic"/>
+    <param name="onload" value="true"/>
+  </feature>
+
+  <feature name="TapjackingProtectionPlugin">
+    <param name="android-package" value="com.bedefended.tapjackingprotection.TapjackingProtectionPlugin"/>
+    <param name="onload" value="true"/>
+  </feature>
+
+  
+</widget>

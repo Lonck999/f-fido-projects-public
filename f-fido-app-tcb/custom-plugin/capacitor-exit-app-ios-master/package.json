@@ -1,0 +1,55 @@
+{
+  "name": "capacitor-exit-app-ios",
+  "version": "1.2.2",
+  "description": "exit app on ios",
+  "main": "dist/plugin.js",
+  "module": "dist/esm/index.js",
+  "types": "dist/esm/index.d.ts",
+  "scripts": {
+    "swiftlint": "node-swiftlint",
+    "build": "npm run clean",
+    "clean": "rimraf ./dist",
+    "watch": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "author": "Manh Do",
+  "license": "MIT",
+  "devDependencies": {
+    "@capacitor/core": "2.0.0",
+    "@capacitor/ios": "^2.0.0",
+    "@ionic/swiftlint-config": "^1.0.0",
+    "@rollup/plugin-node-resolve": "^8.1.0",
+    "rimraf": "^3.0.2",
+    "rollup": "^2.58.0",
+    "swiftlint": "^1.0.1",
+    "typescript": "^4.1.0"
+  },
+  "peerDependencies": {
+    "@capacitor/core": "^2.0.0"
+  },
+  "files": [
+    "ios/",
+    "CapacitorExitAppIos.podspec"
+  ],
+  "keywords": [
+    "capacitor",
+    "plugin",
+    "native",
+    "ios",
+    "exit app",
+    "quit app"
+  ],
+  "capacitor": {
+    "ios": {
+      "src": "ios"
+    }
+  },
+  "swiftlint": "@ionic/swiftlint-config",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tienmanh94hbk/capacitor-exit-app-ios"
+  },
+  "bugs": {
+    "url": "https://github.com/tienmanh94hbk/capacitor-exit-app-ios/issues"
+  }
+}

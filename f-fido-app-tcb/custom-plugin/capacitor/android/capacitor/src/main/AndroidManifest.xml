@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.getcapacitor.android">
+    <uses-feature android:name="android.hardware.camera"
+        android:required="false" />
+
+    <application
+        android:networkSecurityConfig="@xml/network_security_config">
+        <service android:name="com.getcapacitor.plugin.background.BackgroundTaskService" android:exported="false" />
+        <receiver android:exported="false" android:name="com.getcapacitor.plugin.notification.TimedNotificationPublisher" />
+        <receiver android:exported="false" android:name="com.getcapacitor.plugin.notification.NotificationDismissReceiver" />
+        <meta-data android:name="firebase_messaging_auto_init_enabled" android:value="false" />
+        <service android:exported="false" android:name="com.getcapacitor.CapacitorFirebaseMessagingService" android:stopWithTask="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+        <receiver android:name="com.getcapacitor.plugin.notification.LocalNotificationRestoreReceiver" android:directBootAware="true" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+            </intent-filter>
+        </receiver>
+    </application>
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+</manifest>

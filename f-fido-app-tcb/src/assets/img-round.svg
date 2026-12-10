@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.831" height="63.477" viewBox="0 0 226.831 63.477">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="パス_1718" data-name="パス 1718" d="M29.775,57.728c.016-.085.026-.171.039-.256.016-.115.036-.229.046-.345.021-.214.033-.429.033-.648s-.013-.424-.032-.633c0-.045-.007-.09-.012-.135q-.032-.274-.083-.541c-.015-.078-.031-.154-.048-.231-.026-.115-.056-.229-.089-.342q-.062-.222-.138-.436c-.015-.046-.032-.09-.049-.136-.085-.225-.18-.445-.286-.658h0A6.982,6.982,0,0,0,18.1,51.389a21.82,21.82,0,0,1-.22-39.513A6.989,6.989,0,0,0,29.4,9.58c.055-.138.107-.277.153-.419.022-.068.042-.138.062-.207.048-.165.092-.331.129-.5.009-.043.016-.088.025-.132.037-.194.069-.391.09-.591,0-.018,0-.037,0-.057.021-.222.034-.447.034-.675s-.012-.468-.035-.7c-.019-.191-.051-.377-.085-.563-.006-.035-.009-.071-.016-.105a6.994,6.994,0,0,0-13.85,1.154,27.266,27.266,0,0,0-.005,49.59c0,.035,0,.068,0,.1a6.994,6.994,0,0,0,13.752,1.8c.009-.034.018-.068.026-.1C29.713,58.032,29.748,57.881,29.775,57.728Z" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <path id="パス_8251" data-name="パス 8251" d="M29.775,57.728c.016-.085.026-.171.039-.256.016-.115.036-.229.046-.345.021-.214.033-.429.033-.648s-.013-.424-.032-.633c0-.045-.007-.09-.012-.135q-.032-.274-.083-.541c-.015-.078-.031-.154-.048-.231-.026-.115-.056-.229-.089-.342q-.062-.222-.138-.436c-.015-.046-.032-.09-.049-.136-.085-.225-.18-.445-.286-.658h0A6.982,6.982,0,0,0,18.1,51.389a21.82,21.82,0,0,1-.22-39.513A6.989,6.989,0,0,0,29.4,9.58c.055-.138.107-.277.153-.419.022-.068.042-.138.062-.207.048-.165.092-.331.129-.5.009-.043.016-.088.025-.132.037-.194.069-.391.09-.591,0-.018,0-.037,0-.057.021-.222.034-.447.034-.675s-.012-.468-.035-.7c-.019-.191-.051-.377-.085-.563-.006-.035-.009-.071-.016-.105a6.994,6.994,0,0,0-13.85,1.154,27.266,27.266,0,0,0-.005,49.59c0,.035,0,.068,0,.1a6.994,6.994,0,0,0,13.752,1.8c.009-.034.018-.068.026-.1C29.713,58.032,29.748,57.881,29.775,57.728Z" transform="translate(63.477) rotate(90)" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="グループ_10622" data-name="グループ 10622" transform="translate(226.831) rotate(90)">
+    <g id="グループ_10597" data-name="グループ 10597" transform="translate(0 155.385)">
+      <g id="グループ_10592" data-name="グループ 10592" transform="translate(0 41.553)">
+        <g id="グループ_10590" data-name="グループ 10590" transform="translate(63.477 0) rotate(90)">
+          <g id="グループ_1961" data-name="グループ 1961" clip-path="url(#clip-path)">
+            <circle id="楕円形_212" data-name="楕円形 212" cx="6.998" cy="6.998" r="6.998" transform="translate(15.897 49.481)" fill="#f5f5f5"/>
+            <circle id="楕円形_213" data-name="楕円形 213" cx="6.998" cy="6.998" r="6.998" transform="translate(15.897 0)" fill="#f5f5f5"/>
+          </g>
+        </g>
+        <g id="マスクグループ_12" data-name="マスクグループ 12" transform="translate(0 0)" clip-path="url(#clip-path-2)">
+          <g id="楕円形_2534" data-name="楕円形 2534" transform="translate(5.117 0)" fill="none" stroke="#6a3c00" stroke-width="4">
+            <ellipse cx="26.848" cy="27.094" rx="26.848" ry="27.094" stroke="none"/>
+            <ellipse cx="26.848" cy="27.094" rx="24.848" ry="25.094" fill="none"/>
+          </g>
+          <path id="パス_8253" data-name="パス 8253" d="M0,0C4.813,0,8.715,3.822,8.715,7.687S4.813,15.373,0,15.373" transform="translate(64.166 20.691) rotate(90)" fill="none" stroke="#1a1311" stroke-miterlimit="10" stroke-width="3" opacity="0.15"/>
+          <path id="パス_8254" data-name="パス 8254" d="M0,0C4.813,0,8.715,3.822,8.715,7.687S4.813,15.373,0,15.373" transform="translate(14.685 20.691) rotate(90)" fill="none" stroke="#1a1311" stroke-miterlimit="10" stroke-width="3" opacity="0.15"/>
+        </g>
+      </g>
+      <g id="グループ_10595" data-name="グループ 10595" transform="translate(0 0)">
+        <g id="グループ_10590-2" data-name="グループ 10590" transform="translate(63.477) rotate(90)">
+          <g id="グループ_1961-2" data-name="グループ 1961" clip-path="url(#clip-path)">
+            <circle id="楕円形_212-2" data-name="楕円形 212" cx="6.998" cy="6.998" r="6.998" transform="translate(15.897 49.481)" fill="#f5f5f5"/>
+            <circle id="楕円形_213-2" data-name="楕円形 213" cx="6.998" cy="6.998" r="6.998" transform="translate(15.897 0)" fill="#f5f5f5"/>
+          </g>
+        </g>
+        <g id="マスクグループ_12-2" data-name="マスクグループ 12" transform="translate(0 0)" clip-path="url(#clip-path-2)">
+          <g id="楕円形_2534-2" data-name="楕円形 2534" transform="translate(5.117 0)" fill="none" stroke="#6a3c00" stroke-width="4">
+            <ellipse cx="26.848" cy="27.094" rx="26.848" ry="27.094" stroke="none"/>
+            <ellipse cx="26.848" cy="27.094" rx="24.848" ry="25.094" fill="none"/>
+          </g>
+          <path id="パス_8253-2" data-name="パス 8253" d="M0,0C4.813,0,8.715,3.822,8.715,7.687S4.813,15.373,0,15.373" transform="translate(64.166 20.691) rotate(90)" fill="none" stroke="#1a1311" stroke-miterlimit="10" stroke-width="3" opacity="0.15"/>
+          <path id="パス_8254-2" data-name="パス 8254" d="M0,0C4.813,0,8.715,3.822,8.715,7.687S4.813,15.373,0,15.373" transform="translate(14.685 20.691) rotate(90)" fill="none" stroke="#1a1311" stroke-miterlimit="10" stroke-width="3" opacity="0.15"/>
+        </g>
+      </g>
+    </g>
+    <g id="グループ_10877" data-name="グループ 10877" transform="translate(0)">
+      <g id="グループ_10592-2" data-name="グループ 10592" transform="translate(0 41.553)">
+        <g id="グループ_10590-3" data-name="グループ 10590" transform="translate(63.477 0) rotate(90)">
+          <g id="グループ_1961-3" data-name="グループ 1961" clip-path="url(#clip-path)">
+            <circle id="楕円形_212-3" data-name="楕円形 212" cx="6.998" cy="6.998" r="6.998" transform="translate(15.897 49.481)" fill="#f5f5f5"/>
+            <circle id="楕円形_213-3" data-name="楕円形 213" cx="6.998" cy="6.998" r="6.998" transform="translate(15.897 0)" fill="#f5f5f5"/>
+          </g>
+        </g>
+        <g id="マスクグループ_12-3" data-name="マスクグループ 12" transform="translate(0 0)" clip-path="url(#clip-path-2)">
+          <g id="楕円形_2534-3" data-name="楕円形 2534" transform="translate(5.117 0)" fill="none" stroke="#6a3c00" stroke-width="4">
+            <ellipse cx="26.848" cy="27.094" rx="26.848" ry="27.094" stroke="none"/>
+            <ellipse cx="26.848" cy="27.094" rx="24.848" ry="25.094" fill="none"/>
+          </g>
+          <path id="パス_8253-3" data-name="パス 8253" d="M0,0C4.813,0,8.715,3.822,8.715,7.687S4.813,15.373,0,15.373" transform="translate(64.166 20.691) rotate(90)" fill="none" stroke="#1a1311" stroke-miterlimit="10" stroke-width="3" opacity="0.15"/>
+          <path id="パス_8254-3" data-name="パス 8254" d="M0,0C4.813,0,8.715,3.822,8.715,7.687S4.813,15.373,0,15.373" transform="translate(14.685 20.691) rotate(90)" fill="none" stroke="#1a1311" stroke-miterlimit="10" stroke-width="3" opacity="0.15"/>
+        </g>
+      </g>
+      <g id="グループ_10595-2" data-name="グループ 10595" transform="translate(0 0)">
+        <g id="グループ_10590-4" data-name="グループ 10590" transform="translate(63.477) rotate(90)">
+          <g id="グループ_1961-4" data-name="グループ 1961" clip-path="url(#clip-path)">
+            <circle id="楕円形_212-4" data-name="楕円形 212" cx="6.998" cy="6.998" r="6.998" transform="translate(15.897 49.481)" fill="#f5f5f5"/>
+            <circle id="楕円形_213-4" data-name="楕円形 213" cx="6.998" cy="6.998" r="6.998" transform="translate(15.897 0)" fill="#f5f5f5"/>
+          </g>
+        </g>
+        <g id="マスクグループ_12-4" data-name="マスクグループ 12" transform="translate(0 0)" clip-path="url(#clip-path-2)">
+          <g id="楕円形_2534-4" data-name="楕円形 2534" transform="translate(5.117 0)" fill="none" stroke="#6a3c00" stroke-width="4">
+            <ellipse cx="26.848" cy="27.094" rx="26.848" ry="27.094" stroke="none"/>
+            <ellipse cx="26.848" cy="27.094" rx="24.848" ry="25.094" fill="none"/>
+          </g>
+          <path id="パス_8253-4" data-name="パス 8253" d="M0,0C4.813,0,8.715,3.822,8.715,7.687S4.813,15.373,0,15.373" transform="translate(64.166 20.691) rotate(90)" fill="none" stroke="#1a1311" stroke-miterlimit="10" stroke-width="3" opacity="0.15"/>
+          <path id="パス_8254-4" data-name="パス 8254" d="M0,0C4.813,0,8.715,3.822,8.715,7.687S4.813,15.373,0,15.373" transform="translate(14.685 20.691) rotate(90)" fill="none" stroke="#1a1311" stroke-miterlimit="10" stroke-width="3" opacity="0.15"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36.2" height="32.321" viewBox="0 0 36.2 32.321">
+  <g id="Fluctuation" transform="translate(-4 -7)">
+    <rect id="Rectangle_2970" data-name="Rectangle 2970" width="5" height="18" rx="1" transform="translate(8 21)" fill="#aa8420"/>
+    <rect id="Rectangle_2971" data-name="Rectangle 2971" width="5" height="15" rx="1" transform="translate(16 24)" fill="#e1d3ae"/>
+    <rect id="Rectangle_2972" data-name="Rectangle 2972" width="6" height="20" rx="1" transform="translate(24 19)" fill="#aa8420"/>
+    <rect id="Rectangle_2973" data-name="Rectangle 2973" width="5" height="23.781" rx="1" transform="translate(33 15.219)" fill="#e1d3ae"/>
+    <path id="Path_6218" data-name="Path 6218" d="M10.464,7a6.464,6.464,0,1,0,6.464,6.464A6.464,6.464,0,0,0,10.464,7Zm0,5.818a1.934,1.934,0,0,1,.646,3.759V16.7a.646.646,0,1,1-1.293,0v-.119a1.936,1.936,0,0,1-1.293-1.82.646.646,0,1,1,1.293,0,.646.646,0,1,0,.646-.646,1.934,1.934,0,0,1-.646-3.759v-.119a.646.646,0,1,1,1.293,0v.119a1.936,1.936,0,0,1,1.293,1.82.646.646,0,0,1-1.293,0,.646.646,0,1,0-.646.646Z" transform="translate(0)" fill="#aa8420"/>
+    <path id="Path_6217" data-name="Path 6217" d="M39.553,56.293H4.646a.646.646,0,0,1,0-1.293H39.553a.646.646,0,0,1,0,1.293Z" transform="translate(0 -16.972)" fill="#aa8420"/>
+  </g>
+</svg>

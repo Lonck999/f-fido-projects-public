@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">合庫金融Fast-ID</string>
+    <string name="webcomm_fido_touch_id_reg" translatable="false">Please press your fingerprint to enable this function</string>
+    <string name="webcomm_fido_touch_id_auth" translatable="false">Please press your fingerprint for authentication</string>
+</resources>

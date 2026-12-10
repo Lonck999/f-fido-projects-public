@@ -1,0 +1,13 @@
+{
+  "appId": "tw.com.tcbbank.ffido",
+  "appName": "f-fido-app-tcb",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "plugins": {
+    "PushNotifications": {
+      "presentationOptions": [
+        "badge"
+      ]
+    }
+  }
+}

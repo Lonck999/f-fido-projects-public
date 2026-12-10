@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+  <g id="radio-checked" transform="translate(0 0)">
+    <g id="组_19982" data-name="组 19982" transform="translate(0 0)">
+      <path id="路径_12161" data-name="路径 12161" d="M68.059,72.117A4.059,4.059,0,1,0,64,68.059,4.059,4.059,0,0,0,68.059,72.117Z" transform="translate(-58.059 -58.059)" fill="#67aa41"/>
+      <path id="路径_12162" data-name="路径 12162" d="M36,26A10,10,0,1,1,26,16,10,10,0,0,1,36,26Zm-2,0a8,8,0,1,1-8-8A8,8,0,0,1,34,26Z" transform="translate(-16 -16)" fill="#67aa41" fill-rule="evenodd"/>
+    </g>
+  </g>
+</svg>

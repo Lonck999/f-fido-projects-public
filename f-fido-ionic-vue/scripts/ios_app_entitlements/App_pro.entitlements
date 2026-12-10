@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>aps-environment</key>
+	<string>development</string>
+	<key>com.apple.developer.associated-domains</key>
+	<array>
+		<!-- 預設只開正式環境的universal link-->
+		<string>applinks:ffido.megabank.com.tw</string>
+		<!-- 偉康兆豐測試環境 -->
+		<!-- <string>applinks:mega.apps.oc.webcomm.com.tw</string> -->
+		<!-- 兆豐uat測試環境 -->
+		<!-- <string>applinks:ffidouat.megabank-t.com.tw?mode=developer</string> -->
+		<!-- 兆豐sit測試環境 managed代表企業內部測試 -->
+		<!-- <string>applinks:ffidosit.megabank-t.com.tw?mode=managed</string> -->
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,45 @@
+platform :ios, '11.0'
+use_frameworks!
+
+# workaround to avoid Xcode caching of Pods that requires
+# Product -> Clean Build Folder after new Cordova plugins installed
+# Requires CocoaPods 1.6 or newer
+install! 'cocoapods', :disable_input_output_paths => true
+
+def capacitor_pods
+  # Automatic Capacitor Pod dependencies, do not delete
+  pod 'Capacitor', :path => '../../node_modules/@capacitor/ios'
+  pod 'CapacitorCordova', :path => '../../node_modules/@capacitor/ios'
+  pod 'CapacitorCommunityBarcodeScanner', :path => '../../custom-plugin/capacitor-community/barcode-scanner'
+  pod 'CapacitorDeviceModelIos', :path => '../../custom-plugin/capacitor-device-model-ios'
+  pod 'CapacitorExitAppIos', :path => '../../custom-plugin/capacitor-exit-app-ios-master'
+  pod 'CapacitorSecureStoragePlugin', :path => '../../node_modules/capacitor-secure-storage-plugin'
+  pod 'CordovaPlugins', :path => '../capacitor-cordova-ios-plugins'
+end
+
+def fix_pods_app_frameworks
+  post_install do |installer|
+    installer.pods_project.targets.each do |target|
+      shell_script_path = "Pods/Target Support Files/#{target.name}/#{target.name}-frameworks.sh"
+      if File::exists?(shell_script_path)
+        shell_script_input_lines = File.readlines(shell_script_path)
+        shell_script_output_lines = shell_script_input_lines.map { |line| line.sub("source=\"$(readlink \"${source}\")\"", "source=\"$(readlink -f \"${source}\")\"") }
+        File.open(shell_script_path, 'w') do |f|
+          shell_script_output_lines.each do |line|
+            f.write line
+          end
+        end
+      end
+      # Fix libarclite_xxx.a file not found.
+      target.build_configurations.each do |config|
+        config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '11.0'
+      end
+    end
+  end
+end
+
+target 'App' do
+  capacitor_pods
+  fix_pods_app_frameworks
+  # Add your Pods here
+end

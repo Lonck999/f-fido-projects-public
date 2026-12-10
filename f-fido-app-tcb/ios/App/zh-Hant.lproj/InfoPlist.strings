@@ -1,0 +1,10 @@
+/* 
+  InfoPlist.strings
+  App
+
+  
+*/
+"NSCameraUsageDescription" = "合庫金融Fast-ID請求提供相機使用權限，將只用於掃描QR Code做註冊綁定行動裝置、身分驗證用途使用。";
+"NSFaceIDUsageDescription" = "合庫金融Fast-ID請求使用者提供Face ID驗證權限，將只用於身分驗證用途使用。";
+"NSPhotoLibraryUsageDescription" = "合庫金融Fast-ID請求提供相簿使用權限，將只用於讀取QR Code圖片做註冊綁定行動裝置、身分驗證用途使用。";
+

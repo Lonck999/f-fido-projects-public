@@ -1,0 +1,17 @@
+{
+    "name": "cordova-plugin-zbarreader",
+    "version": "1.0.0",
+    "description": "For Qrcode read Image",
+    "author": "webcomm max",
+    "cordova": {
+      "id": "cordova-plugin-zbarreader",
+      "platforms": [
+        "android"
+      ]
+    },
+    "keywords": [
+      "cordova",
+      "plugin",
+      "zbarreader"
+    ]
+  }

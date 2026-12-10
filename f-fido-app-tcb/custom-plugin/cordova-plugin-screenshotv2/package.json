@@ -1,0 +1,56 @@
+{
+  "_from": "cordova-plugin-screenshotv2",
+  "_id": "cordova-plugin-screenshotv2@1.2.6",
+  "_inBundle": false,
+  "_integrity": "sha512-OqKbWgHCwIkYnkNnSEMu6Bq9cZBo+Cpu0Hc7dpS6dveYH2M1wSpfdv1xOPBU4GapK4yqsIvxE28xd3RyJfPUmQ==",
+  "_location": "/cordova-plugin-screenshotv2",
+  "_phantomChildren": {},
+  "_requested": {
+    "type": "tag",
+    "registry": true,
+    "raw": "cordova-plugin-screenshotv2",
+    "name": "cordova-plugin-screenshotv2",
+    "escapedName": "cordova-plugin-screenshotv2",
+    "rawSpec": "",
+    "saveSpec": null,
+    "fetchSpec": "latest"
+  },
+  "_requiredBy": [
+    "#USER"
+  ],
+  "_resolved": "https://registry.npmjs.org/cordova-plugin-screenshotv2/-/cordova-plugin-screenshotv2-1.2.6.tgz",
+  "_shasum": "d125776d68c500cac95195808beb08f95daac05b",
+  "_spec": "cordova-plugin-screenshotv2",
+  "_where": "/Users/liaoyilin/Desktop/TSB/cardailyapp/src-cordova",
+  "author": "",
+  "bugs": {
+    "url": "https://github.com/guoanfamily/cordova-plugin-screenshot/issues"
+  },
+  "bundleDependencies": false,
+  "cordova": {
+    "id": "cordova-plugin-screenshotv2",
+    "platforms": [
+      "android"
+    ]
+  },
+  "deprecated": false,
+  "description": "detect screenshot event,return the img file full path",
+  "engines": {
+    "name": "cordova",
+    "version": ">=7.0.0"
+  },
+  "homepage": "https://github.com/guoanfamily/cordova-plugin-screenshot#readme",
+  "keywords": [
+    "screenshot",
+    "detect image",
+    "ecosystem:cordova",
+    "cordova-android"
+  ],
+  "license": "ISC",
+  "name": "cordova-plugin-screenshotv2",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guoanfamily/cordova-plugin-screenshot.git"
+  },
+  "version": "1.2.6"
+}

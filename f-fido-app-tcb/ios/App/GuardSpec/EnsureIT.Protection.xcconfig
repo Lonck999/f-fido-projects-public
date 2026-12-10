@@ -1,0 +1,36 @@
+// Copyright (C) Digital.ai Software, Inc. 2001-2021.
+// All rights Reserved.
+
+//------------------------------------------------------------------------------
+// Update "/Applications/EnsureIT.app" in lines below to the current location of your EnsureIT
+// installation
+// For more information on how to use this file, please reference the EnsureIT
+// Developer's Guide
+//------------------------------------------------------------------------------
+
+ENSUREIT_DIR=/Users/mac/Desktop/Arxan/EIT_14.2.0/EnsureIT
+#include "/Users/mac/Desktop/Arxan/EIT_14.2.0/EnsureIT/XcodeIntegration/EnsureIT.Definitions.xcconfig"
+
+// MARK: - ========== 視專案需求再決定是否使用以下參數 ==========
+
+ENABLE_BITCODE = No
+OTHER_LDFLAGS =$(inherited) ${ENSUREIT_LDFLAGS} -Wcompile-gs,GuardSpec/GuardSpec.cpp -Wl,-no_fixup_chains
+OTHER_CFLAGS = $(inherited) -ensureit-compile
+OTHER_SWIFT_FLAGS =$(inherited) ${ENSUREIT_SWIFT_COMPILE}
+
+
+
+// MARK: - ========== dSYM ================================
+
+DEPLOYMENT_POSTPROCESSING = YES             // Build Setting → Deployment → Deployment Postprocessing
+COPY_PHASE_STRIP = YES                      // Build Setting → Deployment → Strip Debug Symbols During Copy
+STRIP_INSTALLED_PRODUCT = YES               // Build Setting → Deployment → Strip Linked Product
+STRIP_STYLE = all                           // Build Setting → Deployment → Strip Style
+GCC_GENERATE_DEBUGGING_SYMBOLS = YES        // Build Setting → Apple Clang - Code Generation → Generate Debug Symbols
+DEBUG_INFORMATION_FORMAT = dwarf-with-dsym  // Build Setting → Build Options → Debug Information Format
+// TODO: 請在「OTHER_LDFLAGS」加上兩個 Flags：-ensureit-enable-dsym -Wfin,-disable-strip
+
+GCC_OPTIMIZATION_LEVEL = 0                  // Build Setting → Apple Clang - Code Generation → Optimization Level
+SWIFT_OPTIMIZATION_LEVEL = -Onone           // Build Setting → Swift Compiler - Code Generation → Optimization Level
+
+

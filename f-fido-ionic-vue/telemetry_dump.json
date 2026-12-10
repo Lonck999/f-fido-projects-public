@@ -1,0 +1,18 @@
+{
+	"build_info": {
+		"input_type": "UNSPECIFIED_INPUT_TYPE",
+		"customer_id": "AC00007218",
+		"licensee": "c06d037cb3b837fcd4075f5a4500066a0f4ef97cbc5b4d742666cb7bed563308",
+		"license_package": "c06d037cb3b837fcd4075f5a4500066a0f4ef97cbc5b4d742666cb7bed563308",
+		"product": "IXGUARD",
+		"product_version": "4.9.4 stable",
+		"os": "MAC",
+		"os_version": "13.5.1",
+		"result": "ERROR",
+		"result_error": "Fatal runtime error occurred : The output file already exists: \"/Users/chenminjia/f-fido-ionic-vue/ixguard-output/appix.ipa\"",
+		"build_platform_version": "Xcode 14.3.1",
+		"processing_time_ms": 1000,
+		"auto_config": "OMITTED",
+		"build_id": "41988E15-1394-4DA7-B902-073CF608889E"
+	}
+}

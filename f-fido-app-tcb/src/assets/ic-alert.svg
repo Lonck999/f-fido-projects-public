@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="85" height="85" viewBox="0 0 85 85">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_5252" data-name="Rectangle 5252" width="85" height="85" transform="translate(4801 1447)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <rect id="Rectangle_5254" data-name="Rectangle 5254" width="85" height="75" transform="translate(0.184)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+    <clipPath id="clip-path-3">
+      <path id="Polygon_41" data-name="Polygon 41" d="M39.689,13.649a9,9,0,0,1,15.623,0l31.98,55.88A9,9,0,0,1,79.48,83H15.52A9,9,0,0,1,7.709,69.53Z" transform="translate(0.313 -0.031)" fill="#ff9336" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+    <clipPath id="clip-path-4">
+      <rect id="Rectangle_5253" data-name="Rectangle 5253" width="45" height="86" transform="translate(0.5 -0.458)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Mask_Group_12388" data-name="Mask Group 12388" transform="translate(-4801 -1447)" clip-path="url(#clip-path)">
+    <g id="Mask_Group_12387" data-name="Mask Group 12387" transform="translate(4800.816 1452)" clip-path="url(#clip-path-2)">
+      <g id="Mask_Group_12386" data-name="Mask Group 12386" transform="translate(-5.129 -7.969)" clip-path="url(#clip-path-3)">
+        <path id="Polygon_39" data-name="Polygon 39" d="M39.689,13.649a9,9,0,0,1,15.623,0l31.98,55.88A9,9,0,0,1,79.48,83H15.52A9,9,0,0,1,7.709,69.53Z" transform="translate(0.313 -0.031)" fill="#ffd836"/>
+        <g id="Mask_Group_12385" data-name="Mask Group 12385" transform="translate(47.813 4.427)" opacity="0.399" clip-path="url(#clip-path-4)">
+          <path id="Polygon_40" data-name="Polygon 40" d="M39.689,13.649a9,9,0,0,1,15.623,0l31.98,55.88A9,9,0,0,1,79.48,83H15.52A9,9,0,0,1,7.709,69.53Z" transform="translate(-47.5 -4.458)" fill="#fff"/>
+        </g>
+        <path id="Path_13109" data-name="Path 13109" d="M13.775,44.944a4.167,4.167,0,0,1-4.2-4.408,4.168,4.168,0,0,1,4.2-4.408,4.091,4.091,0,0,1,4.2,4.408A4.128,4.128,0,0,1,13.775,44.944ZM15.427,28.11c-.635,2.164-2.634,2.2-3.3,0-.767-2.539-3.495-12.176-3.495-18.435,0-8.259,10.333-8.3,10.333,0C18.962,15.972,16.088,25.859,15.427,28.11Z" transform="translate(33.271 30.025)" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>

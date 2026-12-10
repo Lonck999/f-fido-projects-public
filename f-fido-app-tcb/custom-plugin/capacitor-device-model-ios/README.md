@@ -1,0 +1,51 @@
+# capacitor-device-model-ios
+
+Capacitor plugin to force quit app on Ios
+
+> ### Notice
+>
+> This plugin may not be allowed upon apple review.
+
+## Method
+| method            | info                                          | platform    |
+| ----------------- | --------------------------------------------- | ----------- |
+| `killApp()  `     | force quit app every where call it            | ios         |
+
+## Usage
+
+```$xslt
+import {Plugins} from '@capacitor/core';
+const { DeviceModelPlugin } = Plugins;
+
+//
+//
+    if (this.platform.is('android')) {
+      navigator['app'].exitApp();
+    } else {
+      DeviceModelPlugin.killApp().then();
+    }
+//
+//
+```
+
+## iOS setup
+
+- `sudo gem install cocoapods` _(once a time)_
+- `ionic start my-cap-app --capacitor`
+- `cd my-cap-app`
+- `mkdir www && touch www/index.html`
+- `npx cap add ios`
+- `npx cap sync ios` _(always do sync after a plugin install)_
+- `npx cap open ios`
+
+* sign your app at xcode (general tab)
+
+
+## Cheers 🍻
+
+## Follow me [@Facebook](https://api.example.com/manh.do.186)
+
+## License
+
+MIT
+

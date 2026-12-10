@@ -1,0 +1,18 @@
+{
+  "name": "cordova-plugin-USBDebuggingChecker",
+  "version": "1.0.0",
+  "description": "Cordova plugin to check USB debugging mode",
+  "author": "webcomm Jason",
+  "cordova": {
+    "id": "cordova-plugin-usb-debugging-checker",
+    "platforms": [
+      "android"
+    ]
+  },
+  "keywords": [
+    "cordova",
+    "plugin",
+    "USB debugging",
+    "debug mode"
+  ]
+}

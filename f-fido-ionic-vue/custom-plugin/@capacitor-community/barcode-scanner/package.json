@@ -1,0 +1,104 @@
+{
+  "_args": [
+    [
+      "@capacitor-community/barcode-scanner@1.2.1",
+      "/Users/chenminjia/f-fido-ionic-vue"
+    ]
+  ],
+  "_from": "@capacitor-community/barcode-scanner@1.2.1",
+  "_id": "@capacitor-community/barcode-scanner@1.2.1",
+  "_inBundle": false,
+  "_integrity": "sha512-6NZf4O2ZUmlhqgQvTihc96/AMOGtKSsuru790+f7TCceSTYRrl3SCepUY02WBsUHR+G8HSqrTNvkgTxDA+hGsg==",
+  "_phantomChildren": {},
+  "_requested": {
+    "type": "version",
+    "registry": true,
+    "raw": "@capacitor-community/barcode-scanner@1.2.1",
+    "name": "@capacitor-community/barcode-scanner",
+    "escapedName": "@capacitor-community%2fbarcode-scanner",
+    "scope": "@capacitor-community",
+    "rawSpec": "1.2.1",
+    "saveSpec": null,
+    "fetchSpec": "1.2.1"
+  },
+  "_resolved": "https://registry.npmjs.org/@capacitor-community/barcode-scanner/-/barcode-scanner-1.2.1.tgz",
+  "_spec": "1.2.1",
+  "_where": "/Users/chenminjia/f-fido-ionic-vue",
+  "author": {
+    "name": "tafelnl"
+  },
+  "bugs": {
+    "url": "https://github.com/DutchConcepts/capacitor-barcode-scanner/issues"
+  },
+  "capacitor": {
+    "ios": {
+      "src": "ios"
+    },
+    "android": {
+      "src": "android"
+    }
+  },
+  "dependencies": {},
+  "description": "A fast and efficient (QR) barcode scanner for Capacitor",
+  "devDependencies": {
+    "@capacitor/android": "^2.4.2",
+    "@capacitor/core": "^2.4.2",
+    "@capacitor/ios": "^2.4.2",
+    "@ionic/prettier-config": "^1.0.0",
+    "@ionic/swiftlint-config": "^1.0.0",
+    "@rollup/plugin-node-resolve": "^8.1.0",
+    "husky": "^4.3.0",
+    "np": "^6.5.0",
+    "prettier": "^2.1.2",
+    "prettier-plugin-java": "^0.8.3",
+    "pretty-quick": "^3.1.0",
+    "rimraf": "^3.0.0",
+    "rollup": "^2.21.0",
+    "swiftlint": "^1.0.1",
+    "typescript": "~3.8.3"
+  },
+  "directories": {
+    "example": "examples"
+  },
+  "files": [
+    "dist/",
+    "ios/",
+    "android/",
+    "CapacitorCommunityBarcodeScanner.podspec"
+  ],
+  "homepage": "https://github.com/DutchConcepts/capacitor-barcode-scanner#readme",
+  "husky": {
+    "hooks": {
+      "pre-commit": "npx pretty-quick --staged"
+    }
+  },
+  "keywords": [
+    "capacitor",
+    "plugin",
+    "native"
+  ],
+  "license": "MIT",
+  "main": "dist/plugin.js",
+  "module": "dist/esm/index.js",
+  "name": "@capacitor-community/barcode-scanner",
+  "peerDependencies": {
+    "@capacitor/core": "^2.4.2"
+  },
+  "prettier": "@ionic/prettier-config",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DutchConcepts/capacitor-barcode-scanner.git"
+  },
+  "scripts": {
+    "build": "npm run clean && tsc && rollup -c rollup.config.js",
+    "clean": "rimraf ./dist",
+    "lint": "npm run prettier -- --check && npm run swiftlint -- lint",
+    "prepublishOnly": "npm run build",
+    "prettier": "prettier \"**/*.{css,html,ts,js,java}\"",
+    "swiftlint": "node-swiftlint",
+    "watch": "tsc --watch"
+  },
+  "swiftlint": "@ionic/swiftlint-config",
+  "types": "dist/esm/index.d.ts",
+  "version": "1.2.1"
+}
